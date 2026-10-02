@@ -1,0 +1,20 @@
+Privacy Policy (English)
+Football Quiz Game is a free and funny word quiz  game that can be played online.
+Data Collection:
+No personal information are collected by the game. Game has a "Guest" user login system, users later can change this user name, game progress of the user is tracked by this usernames. 
+Collected data is: 
+Userdata (A username, password and an ingame icon selected by user as his/her profile picture)
+Progress data ( Highest scores and game records of the player)
+No additional data saved in the game. Firebase Database is used to save mentioned data.
+Ads:
+The game shows only ads from Google's Admob.
+
+Gizlilik Politikası (Türkçe)
+Futbol Bilgi Yarışması eğlenceli ve ücretsiz bir bilgi yarışması oyunudur.
+Veri Toplama:
+Kullanıcılara ait hiçbir kişisel bilgi oyun tarafından toplanmaz ve kullanılmaz. Oyunda "Misafir" giriş sistemi vardır, oyuncu daha sonra isterse misafir kullanıcı adını kendi istediği bir ad ile değiştirebilir, oyuncunun oyun içerisindeki gelişimi bu kullanıcı adı üzerinden takip edilir.
+Oyunda toplanan veriler:
+Kullanıcı Bilgileri (Kullanıcı adı, şifre ve oyuncu profil resmi)
+Oyuncu Skorları (En yüksek puanlar, galibiyetler, rekorlar vs.)
+Reklam Gösterimi:
+Oyun içerisinde sadece Google Admob tarafından sağlanan reklamlar gösterilmektedir.
